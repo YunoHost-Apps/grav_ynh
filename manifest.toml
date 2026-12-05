@@ -7,7 +7,7 @@ name = "Grav"
 description.en = "Modern open source flat-file CMS"
 description.fr = "CMS moderne basé sur des fichiers plats"
 
-version = "2.2.37~ynh1"
+version = "2.2.40~ynh1"
 
 maintainers = ["tituspijean"]
 
@@ -68,14 +68,14 @@ ram.runtime = "50M"
     autoupdate.upstream = "https://github.com/trilbymedia/grav-plugin-login-ldap"
 
     [resources.sources.main]
-    url = "https://github.com/getgrav/grav/releases/download/2.2.37/grav-admin-v2.2.37.zip"
-    sha256 = "bc1845adebd707c6d36262ff08924f02fbae7aa1bb1dc0946d50c1bffeee6dfe"
+    url = "https://github.com/getgrav/grav/releases/download/2.2.40/grav-admin-v2.2.40.zip"
+    sha256 = "f27e127819a0d7e7007b8ffc32e43b0fe130f7d3c2ad2491e7c8ccc73c343071"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "grav-admin.*.zip"
 
     [resources.sources.app-upgrade]
-    url = "https://github.com/getgrav/grav/releases/download/2.2.37/grav-update-v2.2.37.zip"
-    sha256 = "5ab37a03e470257e45b22aed0a6e1d3159ad3c015b22ad2ba3f628bdfbfff9de"
+    url = "https://github.com/getgrav/grav/releases/download/2.2.40/grav-update-v2.2.40.zip"
+    sha256 = "b4a0b654dc5e3c8d9e53e74263c6eb67ff665f4e9597f9821eeee1a1385d7e53"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "grav-update.*.zip"
 
